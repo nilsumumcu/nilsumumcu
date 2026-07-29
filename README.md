@@ -11,10 +11,11 @@ My projects combine **ASP.NET Core and Blazor** for web experiences with **.NET 
 | Project | Scope | Technology |
 | --- | --- | --- |
 | [SuperFly](https://github.com/nilsumumcu/superfly) | ERP-style management of accounts, inventory, products, cash, invoices, and dispatches across web and mobile | C#, .NET, Blazor, .NET MAUI, REST services, SQL |
-| [CRM](https://github.com/nilsumumcu/crm) | Customer and purchase management with dashboards, authentication, user management, reminders, bulk email, and web/mobile clients | C#, ASP.NET Core, Blazor, .NET MAUI |
+| **Kuyum CRM** · private case study | Multi-tenant corporate CRM and jewelry management panel with customer, purchase, payment, certificate, reminder, user, subscription, and email campaign workflows | C#, ASP.NET Core, Blazor, .NET MAUI, EF Core, SQL Server |
 | [ErcanDeco Platform](https://github.com/nilsumumcu/deco-platform) | Customer-facing product website, management panel, and API server in one solution | C#, Blazor, ASP.NET Core, REST API |
 | [CityGuide Platform](https://github.com/nilsumumcu/cguide-platform) | Client and server applications for a city and travel guide experience | C#, Blazor, ASP.NET Core, REST API |
-| [Jewelry Suite](https://github.com/nilsumumcu/jewelry-suite) | Jewelry business applications covering account workflows, gold data, and barcode utilities | C#, .NET MAUI, Blazor, XAML |
+
+The Kuyum CRM source is currently private while its portfolio edition receives an additional security and data-exposure review.
 
 ## Technical focus
 

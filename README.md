@@ -31,4 +31,8 @@ My projects combine **ASP.NET Core and Blazor** for web experiences with **.NET 
 - Web and mobile clients sharing models, components, and services
 - Inventory, account, invoice, dispatch, purchase, and reporting workflows
 
+## Contact
+
+- **Email:** [nilsumumcu3@gmail.com](mailto:nilsumumcu3@gmail.com)
+
 > The repositories on this profile are portfolio-safe versions. Credentials, connection strings, private APIs, deployment profiles, and production data are intentionally excluded.

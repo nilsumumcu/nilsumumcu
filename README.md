@@ -12,8 +12,7 @@ My projects combine ASP.NET Core and Blazor for web experiences with .NET MAUI B
 | --- | --- | --- |
 | [Kuyum CRM](https://github.com/nilsumumcu/kuyum-crm) | Multi-tenant corporate CRM and jewelry management platform covering customers, purchases, payments, certificates, reminders, users, subscriptions and email campaigns | C#, ASP.NET Core, Blazor, .NET MAUI, EF Core, SQL Server |
 | [SuperFly](https://github.com/nilsumumcu/superfly) | ERP-style management of accounts, inventory, products, cash, invoices and dispatches across web and mobile | C#, .NET, Blazor, .NET MAUI, REST services, SQL |
-| [TravelGuide](https://github.com/nilsumumcu/travel-guide) | Cross-platform multilingual travel experience with city, content, event, advertising, map and translation services | C#, .NET MAUI Blazor Hybrid, Blazor Web, REST APIs |
-| [CityGuide Platform](https://github.com/nilsumumcu/cguide-platform) | Multilingual destination platform with a Blazor client and ASP.NET Web API for localized content and administration | C#, Blazor, ASP.NET Web API, REST/JSON |
+| [CityGuide Platform](https://github.com/nilsumumcu/cguide-platform) | End-to-end multilingual city discovery ecosystem combining customer web and mobile experiences, shared translation/content services, an administration panel and a dedicated content API | C#, .NET MAUI Blazor Hybrid, Blazor Web, ASP.NET Web API, REST/JSON |
 | [ErcanDeco Platform](https://github.com/nilsumumcu/deco-platform) | Customer-facing product website, authenticated management panel and dedicated API server | C#, Blazor, ASP.NET Core, REST API |
 
 ## Technical focus

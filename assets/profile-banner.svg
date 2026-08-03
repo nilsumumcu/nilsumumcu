@@ -1,0 +1,40 @@
+<svg width="1280" height="360" viewBox="0 0 1280 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071C22"/>
+      <stop offset="0.52" stop-color="#0B3540"/>
+      <stop offset="1" stop-color="#146C75"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="167" y1="86" x2="522" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4C05E"/>
+      <stop offset="1" stop-color="#F28A30"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="360" rx="28" fill="url(#background)"/>
+  <circle cx="1110" cy="35" r="220" fill="#2BB8B3" fill-opacity="0.09"/>
+  <circle cx="1215" cy="290" r="170" fill="#F4C05E" fill-opacity="0.08"/>
+  <circle cx="1045" cy="190" r="68" fill="#42D3CC" fill-opacity="0.16" filter="url(#glow)"/>
+  <path d="M78 270C235 180 350 330 525 226C674 137 786 195 930 106C1015 53 1095 75 1203 32" stroke="#7EE5DF" stroke-opacity="0.16" stroke-width="2"/>
+  <rect x="78" y="66" width="8" height="226" rx="4" fill="url(#accent)"/>
+  <text x="126" y="139" fill="#F7FAFA" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="2">NILSU MUMCU</text>
+  <text x="128" y="190" fill="#8DE5DF" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="600">FULL-STACK .NET DEVELOPER</text>
+  <text x="128" y="236" fill="#D7E7E8" font-family="Segoe UI, Arial, sans-serif" font-size="22">CRM · ERP · Blazor · .NET MAUI · ASP.NET Core</text>
+  <g transform="translate(128 263)">
+    <rect width="168" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <circle cx="24" cy="21" r="6" fill="#59D98E"/>
+    <text x="42" y="28" fill="#F7FAFA" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">Türkiye</text>
+  </g>
+  <g transform="translate(312 263)">
+    <rect width="270" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="22" y="28" fill="#F7FAFA" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">Enterprise applications</text>
+  </g>
+  <g transform="translate(930 116)">
+    <rect width="218" height="132" rx="22" fill="#06191E" fill-opacity="0.58" stroke="#8DE5DF" stroke-opacity="0.25"/>
+    <text x="28" y="50" fill="#F4C05E" font-family="Consolas, monospace" font-size="20">{ clean code }</text>
+    <text x="28" y="82" fill="#8DE5DF" font-family="Consolas, monospace" font-size="18">web + mobile</text>
+    <text x="28" y="110" fill="#D7E7E8" font-family="Consolas, monospace" font-size="16">business systems</text>
+  </g>
+</svg>

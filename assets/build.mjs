@@ -92,7 +92,9 @@ ${css()}
 <rect x="20" y="12" width="${Math.max(...[].concat(tab).map((x) => x.length)) * 9 + 44}" height="32" rx="10" fill="${c.panel}" stroke="${c.line}" stroke-width="2"/>
 <path transform="translate(38 28)" d="${star(7)}" fill="${c.line}"/>
 ${[].concat(tab).length > 1 ? sw(...[].concat(tab).map((x) => `<text x="52" y="33" font-family="${SANS}" font-size="14" font-weight="700" fill="${c.text}">${esc(x)}</text>`)) : `<text x="52" y="33" font-family="${SANS}" font-size="14" font-weight="700" fill="${c.text}">${esc(tab)}</text>`}
-${[0, 1, 2].map((i) => `<rect x="${W - 100 + i * 28}" y="16" width="22" height="22" rx="6" fill="${c.panel}" stroke="${c.line}" stroke-width="2"/>`).join("")}
+${[0, 1, 2].map((i) => { // minimize, maximize, close
+  const x = W - 100 + i * 28, g = [`M${x + 6} ${16 + 15}H${x + 16}`, `M${x + 6.5} ${16 + 6.5}H${x + 15.5}V${16 + 15.5}H${x + 6.5}Z`, `M${x + 6.5} ${16 + 6.5}L${x + 15.5} ${16 + 15.5}M${x + 15.5} ${16 + 6.5}L${x + 6.5} ${16 + 15.5}`][i];
+  return `<rect x="${x}" y="16" width="22" height="22" rx="6" fill="${c.panel}" stroke="${c.line}" stroke-width="2"/><path d="${g}" fill="none" stroke="${c.line}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>`; }).join("")}
 <rect x="18" y="64" width="${W - 36}" height="${h - 82}" rx="14" fill="${c.panel}" stroke="${c.line}" stroke-width="2.5"/>
 ${body}
 </svg>`;

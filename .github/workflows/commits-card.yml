@@ -6,7 +6,7 @@ on:
     - cron: "17 3 * * *"
   workflow_dispatch:
 permissions:
-  contents: write # only to commit assets/commits.json and assets/img
+  contents: write # only to commit README.md (image version), assets/commits.json and assets/img
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -28,7 +28,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/commits.json assets/img
+          # New image bytes need a new URL, or GitHub's image proxy keeps serving the old copy.
+          if ! git diff --quiet assets/img; then sed -i -E "s/\?v=[0-9]+/?v=${{ github.run_number }}/g" README.md; fi
+          git add README.md assets/commits.json assets/img
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
           git commit -m "Refresh the commit card" -m "Automated: latest messages and ages from the GitHub search API (public repos)."
           git push

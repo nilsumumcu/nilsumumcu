@@ -1,0 +1,10 @@
+{
+  "sample": true,
+  "updated": "2026-12-09T12:00:00Z",
+  "recent": [
+    { "message": "feat: add hotel search filters", "date": "2026-12-09T10:00:00Z" },
+    { "message": "fix: room price rounding", "date": "2026-12-09T07:00:00Z" },
+    { "message": "test: cover booking rules", "date": "2026-12-08T12:00:00Z" },
+    { "message": "docs: update API notes", "date": "2026-12-07T12:00:00Z" }
+  ]
+}

@@ -4,7 +4,7 @@
 // get their own hue, like the folder colours in the file explorer). Text is outlined into paths with the same
 // families Atlas's profile uses (Newsreader, Hanken Grotesk, JetBrains Mono; all SIL OFL 1.1, via
 // @fontsource), because GitHub strips web fonts from a README. Run `bun --bun install` here first, then `bun --bun build.mjs`.
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -102,7 +102,23 @@ const box = (x, y, w, h, [fill, stroke]) => `<rect x="${x}" y="${y}" width="${w}
 
 // Editorial hero (layout borrowed from Atlas's profile): caps eyebrow, serif headline with an
 // underlined phrase, muted paragraph, then pastel chips.
-function hero(c) {
+// Commit card (right side of the hero): the latest commit messages as speech balloons, each with its
+// age. Data is assets/commits.json, refreshed by the GitHub Action (.github/workflows/commits-card.yml);
+// public repos only. Fits inside the hero's inner panel: balloons end 14px before its edge, and the
+// tails sit under their balloon, clear of the next one and of the paragraph below.
+const commitData = existsSync(join(dirname(fileURLToPath(import.meta.url)), "commits.json")) ? JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), "commits.json"), "utf8")) : null;
+const ago = (iso, now) => { const m = Math.max(0, (now - Date.parse(iso)) / 60000); return m < 60 ? `${Math.max(1, Math.round(m))}m` : m < 1440 ? `${Math.round(m / 60)}h` : m < 10080 ? `${Math.round(m / 1440)}d` : `${Math.round(m / 10080)}w`; };
+function commitWidget(c, data) {
+  const now = Date.parse(data.updated), w = 214, h = 34, sans = font(SANS, 600);
+  return data.recent.slice(0, 4).map(({ message, date }, i) => {
+    const x = i % 2 ? 582 : 566, y = 74 + i * 48, [f, s] = c.cats[[0, 4, 3, 6][i]], t = ago(date, now);
+    let m = message; // cut to fit between the left padding and the age
+    if (sans.getAdvanceWidth(m, 12.5) > 150) { while (m.length > 1 && sans.getAdvanceWidth(m + "…", 12.5) > 150) m = m.slice(0, -1); m = m.trimEnd() + "…"; }
+    return `<g class="f pop" style="animation-delay:${(0.3 + i * 0.14).toFixed(2)}s"><path d="M${x + 16} ${y}H${x + w - 16}A16 16 0 0 1 ${x + w} ${y + 16}V${y + h - 16}A16 16 0 0 1 ${x + w - 16} ${y + h}H${x + 38}L${x + 14} ${y + h + 10}L${x + 22} ${y + h}H${x + 16}A16 16 0 0 1 ${x} ${y + h - 16}V${y + 16}A16 16 0 0 1 ${x + 16} ${y}Z" fill="${f}" stroke="${s}" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="${x + 14}" y="${y + 22}" font-family="${SANS}" font-size="12.5" font-weight="600" fill="${c.text}">${esc(m)}</text><text x="${x + w - 14 - font(MONO, 700).getAdvanceWidth(t, 10.5)}" y="${y + 21}" font-family="${MONO}" font-size="10.5" font-weight="700" fill="${s}">${t}</text></g>`;
+  }).join("");
+}
+function hero(c, widget = commitData && commitWidget(c, commitData)) {
   const chip = (i, x, t, [f, s]) => `<g class="f chip" style="animation-delay:${(2.0 + i * 0.12).toFixed(2)}s"><rect x="${x}" y="318" width="${t.length * 9.4 + 28}" height="30" rx="8" fill="${f}" stroke="${s}" stroke-width="2.5"/><text x="${x + 14}" y="338" font-family="${MONO}" font-size="14" font-weight="700" fill="${s}">${t}</text></g>`;
   let x = 48, chips = "";
   [["C#", 0], ["Blazor", 1], [".NET MAUI", 2], ["Rejje", 6]].forEach(([t, k], i) => { chips += chip(i, x, t, c.cats[k]); x += t.length * 9.4 + 40; });
@@ -115,7 +131,7 @@ function hero(c) {
   const star = "M0 -13C2 -4 4 -2 13 0C4 2 2 4 0 13C-2 4 -4 2 -13 0C-4 -2 -2 -4 0 -13Z";
   const sparkles = [[598, 118, 3], [760, 178, 2], [772, 304, 5]]
     .map(([sx, sy, k], i) => `<g transform="translate(${sx} ${sy})"><path class="f spin" style="animation-delay:${(1.1 + i * 0.2).toFixed(2)}s" d="${star}" fill="${c.cats[k][0]}" stroke="${c.cats[k][1]}" stroke-width="2" stroke-linejoin="round"/></g>`).join("");
-  return win(c, 390, "nilsumumcu", `${bubbles}${sparkles}
+  return win(c, 390, "nilsumumcu", `${widget ?? bubbles + sparkles}
 <g class="f rise" style="animation-delay:.1s">${dotLine(48, 108, "</>  NILSU MUMCU · FULL-STACK DEV", 13, 2, c.line)}</g>
 <defs><clipPath id="l1"><rect x="40" y="124" width="560" height="56"/></clipPath><clipPath id="l2"><rect x="40" y="180" width="560" height="60"/></clipPath></defs>
 <g clip-path="url(#l1)">${words("I build apps that", 168, 0.3)}</g><g clip-path="url(#l2)">${words("run everywhere.", 224, 0.3 + 4 * 0.08)}</g>

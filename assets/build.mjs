@@ -84,10 +84,11 @@ const css = () => `<style>.f{transform-box:fill-box;transform-origin:center}.w{t
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>`;
 
 // Window: pink frame, outlined inner panel, a title bar with a tab pill like Obsidian's tab strip.
+// The title bar is inset by half the 3px frame stroke (3.5 = 2 + 1.5), so it never paints over the stroke's inner half and thins the frame.
 const win = (c, h, tab, body, W = globalThis.W0) => `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${h}" viewBox="0 0 ${W} ${h}" role="img">
 ${css()}
 <rect x="2" y="2" width="${W - 4}" height="${h - 4}" rx="20" fill="${c.frame}" stroke="${c.edge}" stroke-width="3"/>
-<rect x="2" y="2" width="${W - 4}" height="50" rx="20" fill="${c.bar}"/><rect x="2" y="30" width="${W - 4}" height="22" fill="${c.bar}"/>
+<rect x="3.5" y="3.5" width="${W - 7}" height="48.5" rx="18.5" fill="${c.bar}"/><rect x="3.5" y="30" width="${W - 7}" height="22" fill="${c.bar}"/>
 <rect x="20" y="12" width="${Math.max(...[].concat(tab).map((x) => x.length)) * 9 + 44}" height="32" rx="10" fill="${c.panel}" stroke="${c.line}" stroke-width="2"/>
 <path transform="translate(38 28)" d="${star(7)}" fill="${c.line}"/>
 ${[].concat(tab).length > 1 ? sw(...[].concat(tab).map((x) => `<text x="52" y="33" font-family="${SANS}" font-size="14" font-weight="700" fill="${c.text}">${esc(x)}</text>`)) : `<text x="52" y="33" font-family="${SANS}" font-size="14" font-weight="700" fill="${c.text}">${esc(tab)}</text>`}

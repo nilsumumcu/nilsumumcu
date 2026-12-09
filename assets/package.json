@@ -1,0 +1,12 @@
+{
+  "name": "profile-assets",
+  "private": true,
+  "type": "module",
+  "description": "Builds the profile README cards. Fonts (OFL 1.1) come from @fontsource, outlined into paths because GitHub strips web fonts.",
+  "devDependencies": {
+    "@fontsource/hanken-grotesk": "^5.0.0",
+    "@fontsource/jetbrains-mono": "^5.0.0",
+    "@fontsource/newsreader": "^5.0.0",
+    "opentype.js": "^1.3.4"
+  }
+}

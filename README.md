@@ -10,6 +10,4 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/projects-dark.svg"><img src="assets/img/projects-light.svg" alt="RejjeNext, RejjeMobile and RejjeMaster" width="830"></picture></p>
 
-<p align="center"><a href="mailto:nilsumumcu3@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/contact-mail-dark.svg"><img src="assets/img/contact-mail-light.svg" alt="Email nilsumumcu3@gmail.com" width="405"></picture></a> <a href="https://github.com/nilsumumcu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/contact-github-dark.svg"><img src="assets/img/contact-github-light.svg" alt="GitHub @nilsumumcu" width="405"></picture></a></p>
-
-<p align="center"><img src="https://ghchart.rshah.org/ff47c5/nilsumumcu" alt="GitHub contribution graph" width="830"></p>
+<p align="center"><a href="mailto:nilsumumcu3@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/contact-mail-dark.svg"><img src="assets/img/contact-mail-light.svg" alt="Email nilsumumcu3@gmail.com" width="340"></picture></a>&emsp;<a href="https://github.com/nilsumumcu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/contact-github-dark.svg"><img src="assets/img/contact-github-light.svg" alt="GitHub @nilsumumcu" width="340"></picture></a></p>

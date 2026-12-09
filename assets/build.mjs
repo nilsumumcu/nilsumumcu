@@ -202,10 +202,10 @@ ${lines.map((l, j) => `<text x="${x + 20}" y="${y + 70 + j * 20}" font-family="$
   return intro + cards;
 }
 const about = (c) => win(c, 160 + 126 + 30, [ABOUT.en.tab, ABOUT.tr.tab], sw(aboutBody(c, "en"), aboutBody(c, "tr")));
-// Contact: a bare pastel box per link, no window (a README image can carry one link only).
+// Contact: a bare pastel box per link, no window (a README image can carry one link only). The 8px margin around the box leaves room for the pop overshoot, which an <img> SVG would otherwise clip at its edge.
 function contact(c, label, value, k) {
   const w = 340, h = 56, [f, s] = c.cats[k];
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img">${css()}<g class="f pop">${box(2, 2, w - 4, h - 4, c.cats[k])}
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w + 16}" height="${h + 16}" viewBox="-8 -8 ${w + 16} ${h + 16}" role="img">${css()}<g class="f pop">${box(2, 2, w - 4, h - 4, c.cats[k])}
 <text x="22" y="33" font-family="${MONO}" font-size="12" font-weight="700" letter-spacing="1.5" fill="${s}">${label}</text>
 <text x="92" y="34" font-family="${SANS}" font-size="17" font-weight="600" fill="${c.text}">${esc(value)}</text>
 <path d="M${w - 38} 38 L${w - 24} 24 M${w - 36} 24 H${w - 24} V36" fill="none" stroke="${s}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></svg>`;

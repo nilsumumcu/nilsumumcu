@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-09T10:26:05.030Z",
+  "updated": "2026-12-10T18:12:43.558Z",
   "recent": [
     {
-      "message": "Build a richer professional profile (#3)",
-      "date": "2026-08-03T10:43:36.000+03:00"
+      "message": "Add minimize, maximize and close icons to the window buttons",
+      "date": "2026-12-09T13:35:56.000+03:00"
     },
     {
-      "message": "Add CityGuide product screenshot gallery (#3)",
-      "date": "2026-07-30T18:13:06.000+03:00"
+      "message": "Let the Action bump the card image version",
+      "date": "2026-12-09T13:35:55.000+03:00"
     },
     {
-      "message": "Add ErcanDeco product screenshot gallery (#2)",
-      "date": "2026-07-30T18:04:28.000+03:00"
+      "message": "Version the card image URLs so stale copies are not served",
+      "date": "2026-12-09T13:33:54.000+03:00"
     },
     {
-      "message": "Add CRM product screenshot gallery (#1)",
-      "date": "2026-07-30T18:03:07.000+03:00"
+      "message": "Regenerate the contact card images with the margin",
+      "date": "2026-12-09T13:32:24.000+03:00"
     }
   ]
 }

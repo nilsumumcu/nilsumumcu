@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-31T10:56:12.288Z",
+  "updated": "2027-01-01T11:06:01.547Z",
   "recent": [
+    {
+      "message": "Remove the appsettings files",
+      "date": "2026-12-31T17:08:12.000+03:00"
+    },
+    {
+      "message": "Remove the appsettings files",
+      "date": "2026-12-31T17:08:07.000+03:00"
+    },
+    {
+      "message": "Remove the appsettings files",
+      "date": "2026-12-31T17:08:03.000+03:00"
+    },
     {
       "message": "Add minimize, maximize and close icons to the window buttons",
       "date": "2026-12-09T13:35:56.000+03:00"
-    },
-    {
-      "message": "Let the Action bump the card image version",
-      "date": "2026-12-09T13:35:55.000+03:00"
-    },
-    {
-      "message": "Version the card image URLs so stale copies are not served",
-      "date": "2026-12-09T13:33:54.000+03:00"
-    },
-    {
-      "message": "Regenerate the contact card images with the margin",
-      "date": "2026-12-09T13:32:24.000+03:00"
     }
   ]
 }

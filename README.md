@@ -4,7 +4,7 @@
 -->
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/hero-dark.svg?v=24"><img src="assets/img/hero-light.svg?v=24" alt="Nilsu Mumcu, full-stack developer: Blazor and .NET MAUI. I build multiplatform apps end to end." width="830"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/about-dark.svg?v=24"><img src="assets/img/about-light.svg?v=24" alt="About: full-stack developer, Blazor and .NET MAUI. Building Rejje, security first, boring code." width="830"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/about-dark.svg?v=24"><img src="assets/img/about-light.svg?v=24" alt="About: full-stack developer, Blazor and .NET MAUI. Building Panels, security first, boring code." width="830"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/stack-dark.svg?v=24"><img src="assets/img/stack-light.svg?v=24" alt="C#, .NET 10, Blazor, .NET MAUI, ASP.NET Core, EF Core, SQL Server, xUnit, PowerShell" width="830"></picture></p>
 

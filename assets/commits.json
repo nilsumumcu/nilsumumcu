@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-01T11:06:01.547Z",
+  "updated": "2027-01-02T10:24:23.479Z",
   "recent": [
+    {
+      "message": "Update README.md",
+      "date": "2027-01-01T18:21:36.000+03:00"
+    },
+    {
+      "message": "Update README.md",
+      "date": "2027-01-01T18:20:11.000+03:00"
+    },
     {
       "message": "Remove the appsettings files",
       "date": "2026-12-31T17:08:12.000+03:00"
@@ -8,14 +16,6 @@
     {
       "message": "Remove the appsettings files",
       "date": "2026-12-31T17:08:07.000+03:00"
-    },
-    {
-      "message": "Remove the appsettings files",
-      "date": "2026-12-31T17:08:03.000+03:00"
-    },
-    {
-      "message": "Add minimize, maximize and close icons to the window buttons",
-      "date": "2026-12-09T13:35:56.000+03:00"
     }
   ]
 }
